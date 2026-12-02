@@ -1,0 +1,6 @@
+{
+  "name": "Peluang Kelas XII — SMAN 1 Balai Riam",
+  "description": "Media pembelajaran matematika interaktif materi Peluang (Ruang Sampel, Peluang Kejadian, Simulasi, Latihan Soal, dan Studi Kasus HOTS) untuk Kelas XII SMA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
